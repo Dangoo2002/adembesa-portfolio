@@ -1,54 +1,223 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <title>Data Scientist Adembesa</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* Navigation Styling */
+
+        nav {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 20px 50px;
+
+            background-color: #1a1e26;
+
+            color: white;
+
+        }
+
+        .logo-text {
+
+            font-weight: bold;
+
+            font-size: 1.6rem;
+
+            color: #6366f1;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin-left: 20px;
+
+            font-size: 0.9rem;
+
+        }
+
+        /* Hero Section Styling */
+
+        .hero-section {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 40px;
+
+            margin-top: 50px;
+
+            padding: 0 50px;
+
+        }
+
+        .profile-image-container {
+
+            position: relative;
+
+            /* Reduced from 280px to 220px */
+
+            width: 220px; 
+
+            height: 220px;
+
+            flex-shrink: 0;
+
+        }
+
+        .profile-image-container img {
+
+            width: 100%;
+
+            height: 100%;
+
+            border-radius: 50%;
+
+            object-fit: cover;
+
+            /* Border and shadow to match the screenshot style */
+
+            border: 6px solid #3b82f6; 
+
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+            display: block;
+
+        }
+
+        /* Content layout */
+
+        .hero-content {
+
+            max-width: 800px;
+
+        }
+
+        .hero-content h1 {
+
+            font-size: 2.2rem; /* Slightly reduced to match the smaller image */
+
+            margin-bottom: 20px;
+
+            color: #1a1e26;
+
+        }
+
+        .project-item {
+
+            background: #f8fafc;
+
+            padding: 15px;
+
+            margin-bottom: 10px;
+
+            border-radius: 8px;
+
+            list-style: none;
+
+        }
+
+    </style>
+
 </head>
+
 <body>
 
 <nav>
-    <div class="logo">Data Scientist Adembesa</div>
+
+    <div class="logo-text">Data Scientist Adembesa</div>
+
     <div>
+
         <a href="index.html">Home</a>
+
         <a href="projects.html">Projects</a>
+
         <a href="about.html">About</a>
+
         <a href="contact.html">Contact</a>
+
     </div>
+
 </nav>
 
 <div class="container">
-    <h1>Data Scientist | Machine Learning Expert | Medical Microbiologist</h1>
 
-    <p>
-        I am a passionate <strong>Data Scientist</strong> with a strong background in 
-        <strong>Medical Microbiology</strong>.  
-        I specialize in applying <strong>Machine Learning</strong> and <strong>AI</strong> to solve 
-        problems in <strong>healthcare, finance, and business domains</strong>.  
-        My niche is health-related analytics, but I am fully versatile — capable of tackling 
-        prediction, classification, segmentation, and optimization problems across industries.
-    </p>
+    <div class="hero-section">
+
+        <div class="profile-image-container">
+
+            <img src="images/image.png" alt="Adembesa Godfrey">
+
+        </div>
+
+        <div class="hero-content">
+
+            <h1>Data Scientist | Machine Learning Expert </h1>
+
+            <p>
+    I am a passionate results-driven <strong>Data Scientist</strong> and <strong>Machine Learning Engineer</strong> 
+    with a strong foundation in <strong>Medical Microbiology</strong>. 
+    I specialize in designing and deploying predictive models and intelligent systems that deliver 
+    measurable business value across <strong>finance, insurance, marketing, and customer analytics</strong>. 
+    My expertise includes prediction, classification, clustering, segmentation, and optimization, 
+    enabling the development of practical, scalable AI solutions across multiple industries, 
+    including healthcare.
+</p>
+
+        </div>
+
+    </div>
+
+    <hr style="margin: 50px 0; border: 0; border-top: 1px solid #eee;">
+
+    <h2>2. Featured Projects</h2>
+
+    <ul>
+
+        <li class="project-item">🇮🇹 <strong>Corporate Financial Risk Assessment System</strong></li>
+
+        <li class="project-item">👥 <strong>Customer Intelligence & Segmentation Platform</strong></li>
+
+        <li class="project-item">📈 <strong>Market Insight & Trend Analysis Engine</strong></li>
+
+        <li class="project-item">📞 <strong>Customer Retention Intelligence System</strong></li>
+
+        <li class="project-item">💰 <strong>Insurance Risk Evaluation & Decision Support App</strong></li>
+
+        <li class="project-item">📈 <strong>Market Trend Forecasting & Analytics App</strong></li>
+
+    </ul>
 
     <br><br>
 
-    <h2>Featured Projects</h2>
-
-   <ul>
-  <li>🇮🇹 <strong>Corporate Financial Risk Assessment System</strong></li>
-  <li>👥 <strong>Customer Intelligence & Segmentation Platform</strong></li>
-  <li>📈 <strong>Market Insight & Trend Analysis Engine</strong></li>
-  <li>📞 <strong>Customer Retention Intelligence System</strong></li>
-  <li>💰 <strong>Insurance Risk Evaluation & Decision Support App</strong></li>
-  <li>📈 <strong>Market Trend Forecasting & Analytics App</strong></li>
-</ul>
-
-    <br><br>
     <a class="btn" href="projects.html">View My Projects</a>
+
 </div>
 
 <footer>
+
     © 2025 Adembesa Godfrey Imbindi — Data Scientist & ML Engineer
+
 </footer>
-<script src="script.js"></script>
+
 </body>
+
 </html>
