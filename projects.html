@@ -22,10 +22,30 @@
 
     <!-- PROJECT 1 -->
     <div class="project-card">
-        <h3>🇮🇹 Corporate Financial Risk Assessment System</h3>
-        <p>A machine learning–driven system that assesses corporate bankruptcy risk using financial ratios and key economic indicators. The system enables early identification of high-risk companies, allowing organizations to reduce financial exposure and prevent potential losses. The model achieved 85% accuracy, delivering a reliable, data-driven solution for proactive financial risk management.</p>
-        <P><strong>Who this is for:</strong>
-Financial analysts, risk managers, credit assessment teams, and investment decision-makers.</P>
+        <h3>🇮🇹 Corporate Financial Risk Assessment Prototype – Proactive Risk Management</h3>
+
+<p>
+    Early identification of corporate financial distress is critical for minimizing credit exposure and supporting informed risk decisions. 
+    This machine learning prototype analyzes <strong>financial ratios and macroeconomic indicators</strong> to predict bankruptcy risk and 
+    classify companies by their likelihood of financial failure.
+</p>
+
+<p>
+    The model achieves <strong>85% predictive accuracy</strong> and was <strong>intentionally optimized for high recall</strong>, reflecting the 
+    business reality that the cost of missing a truly high-risk company is significantly greater than the administrative cost of 
+    reviewing false positives. This design ensures that the majority of at-risk firms are identified early, enabling proactive 
+    intervention and loss mitigation.
+</p>
+
+<p>
+    Built as an end-to-end analytical prototype, the system can be extended to support <strong>automated data ingestion, cloud deployment, 
+    model versioning, and continuous performance monitoring</strong> in a production risk management environment.
+</p>
+
+<p>
+    <strong>Audience:</strong> Financial analysts, credit risk teams, portfolio managers, and corporate strategy stakeholders.
+</p>
+
 
 <p class="image-title"><strong><u>Prediction Accuracy Assessment (Confusion Matrix)</u></strong></strong></p>
        <img src="images/italian banckruptcy confuison matrix.png"
@@ -56,11 +76,30 @@ Financial analysts, risk managers, credit assessment teams, and investment decis
 
     <!-- PROJECT 2 -->
     <div class="project-card">
-        <h3>Customer Intelligence & Segmentation Platform</h3>
-        <p>An analytics platform that segments customers based on behavioral and purchasing patterns using K-Means clustering and PCA. By replacing generic marketing approaches with data-driven segmentation, the system enables targeted campaigns and personalized recommendations. Model effectiveness was validated using Silhouette Score and inertia, ensuring actionable and meaningful customer groups.</p>
+       <h3>Customer Intelligence & Segmentation Prototype – Targeted Marketing Insights</h3>
 
-<p><strong>Who this is for:</strong>
-Marketing teams, growth analysts, product managers, and customer strategy teams.</p>
+<p>
+    Broad, one-size-fits-all marketing campaigns often lead to low engagement and wasted spend. 
+    This prototype applies <strong>customer behavior and purchase data</strong> to segment customers into 
+    distinct groups, enabling more personalized messaging, targeted offers, and improved campaign performance.
+</p>
+
+<p>
+    Segment quality was evaluated using <strong>Silhouette Score</strong> and <strong>inertia</strong>, which measure how 
+    clearly customers fit within their assigned groups and how distinct each group is from the others. 
+    Higher scores indicate more meaningful segments that are easier for marketing teams to act on with confidence.
+</p>
+
+<p>
+    Designed as an extensible analytics prototype, the solution can support <strong>automated data updates, 
+    dashboard integration, and cloud deployment</strong> for ongoing customer intelligence use cases.
+</p>
+
+<p>
+    <strong>Audience:</strong> Marketing teams, customer analysts, and business strategy stakeholders.
+</p>
+
+
         <p class="image-title"><strong><u>K-Means Clustering Output: 3 Customer Segments</u></strong></p>
                <img src="images/Customer_segmentation.png"
      alt="Customer_segmentation.png"
@@ -88,11 +127,31 @@ Marketing teams, growth analysts, product managers, and customer strategy teams.
 
     <!-- PROJECT 3 -->
     <div class="project-card">
-        <h3>Market Insight & Trend Analysis Engine</h3>
-        <p>A data-driven engine built with FastAPI that analyzes historical and live stock data to model market trends and forecast volatility using GARCH models. The system provides reliable insights that support informed trading and investment decisions, with performance validated using AIC, BIC, and backtesting for consistency and robustness.</p>
+        <h3>Market Trend & Volatility Forecasting Prototype – Data-Driven Investment Insights</h3>
 
-<p><strong>Who this is for:</strong>
-Traders, quantitative analysts, portfolio managers, and financial researchers.</p>
+<p>
+    Market volatility directly impacts portfolio risk, capital allocation, and trading decisions. 
+    This prototype uses <strong>historical and live market data</strong> with <strong>GARCH-based volatility modeling</strong> 
+    to estimate future risk levels and identify changing market conditions that may affect investment outcomes.
+</p>
+
+<p>
+    Model performance was evaluated using <strong>AIC and BIC</strong> to balance accuracy with model simplicity, 
+    reducing the risk of overfitting, and <strong>backtesting</strong> to verify that predictions would have 
+    performed reliably on historical market data. Together, these metrics ensure the model produces 
+    stable, decision-ready risk signals rather than short-term noise.
+</p>
+
+<p>
+    Built as an API-driven system using <strong>FastAPI</strong>, the prototype can be extended to support 
+    <strong>real-time data ingestion, cloud deployment, multi-user access, and continuous monitoring</strong> 
+    in an investment analytics environment.
+</p>
+
+<p>
+    <strong>Audience:</strong> Traders, portfolio managers, financial analysts, and investment strategy teams.
+</p>
+
             <p class="image-title"><strong><u>Conditional Volatility Analysis of Apple Stock (±2σ Bands)</u></strong></p>
                <img src="images/Apple daily returns vs 2SD conditional volatility.png"
      alt="Apple daily returns vs 2SD conditional volatility.png"
@@ -122,11 +181,33 @@ Traders, quantitative analysts, portfolio managers, and financial researchers.</
 
     <!-- PROJECT 4 -->
     <div class="project-card">
-        <h3>📞 Customer Retention Intelligence System</h3>
-        <p> An ML-powered system that identifies customers at risk of churn and supports proactive retention strategies. Feature importance was analyzed using odds ratios, enabling clear interpretation of churn drivers and actionable business insights. The model achieved 0.80 training accuracy and 0.82 test accuracy, supporting effective customer retention planning.</p>
+        <h3>📞 Data-Driven Customer Retention Prototype – Proactive Churn Management</h3>
 
-<p><strong>Who this is for:</strong>
-Customer success teams, business analysts, telecom operators, and subscription-based businesses..</p>
+<p>
+    Customer churn directly impacts revenue growth and lifetime value, while acquiring new customers 
+    is significantly more expensive than retaining existing ones. This prototype identifies 
+    <strong>customers at risk of churn</strong> early, enabling targeted retention actions before revenue is lost.
+</p>
+
+<p>
+    The system produces <strong>individual churn risk probabilities</strong> and highlights the 
+    <strong>key behavioral drivers</strong> behind potential churn, such as declining engagement or low feature adoption. 
+    This interpretability allows customer success and operations teams to take focused, cost-effective 
+    retention actions rather than broad, reactive interventions.
+</p>
+
+<p>
+    Modeled in a SaaS context with a <strong>5% monthly churn rate and $50 ARPU</strong>, the prototype demonstrates 
+    how even small improvements in retention can translate into meaningful protection of recurring revenue. 
+    Built as an extensible analytics solution, it can support automation, monitoring, and integration 
+    into existing customer management workflows.
+</p>
+
+<p>
+    <strong>Audience:</strong> Customer success teams, business analysts, telecom operators, and 
+    subscription-based businesses.
+</p>
+
         <p class="image-title"><strong><u>Telco Churn Drivers: Odds Ratio Feature Importance</u></strong></p>
                <img src="images/ODDS RATIO HORIZONTAL BAR TELCOCHURN.png"
      alt="ODDS RATIO HORIZONTAL BAR TELCOCHURN.png"
@@ -152,11 +233,25 @@ Customer success teams, business analysts, telecom operators, and subscription-b
 d
     <!-- PROJECT 5 -->
     <div class="project-card">
-        <h3>Insurance Risk Evaluation & Decision Support App</h3>
-        <p>An interactive decision-support application that evaluates insurance risk profiles using Random Forest Regression and advanced feature engineering. The system supports accurate, data-driven financial planning and underwriting decisions, with performance evaluated using MAE, MSE, and R² to ensure dependable predictions.</p>
+       <h3>Insurance Risk Evaluation & Decision Support App – Data-Driven Pricing Insights</h3>
 
-<p><strong>Who this is for:</strong>
-Insurance analysts, underwriters, actuaries, and financial planning teams.</p>
+<p>
+    Accurately assessing insurance premiums is essential to balance profitability and customer fairness. 
+    This prototype predicts individual insurance costs based on factors such as age, lifestyle, smoking habits, 
+    and dependents, helping insurers make informed pricing decisions quickly and reliably.
+</p>
+
+<p>
+    By highlighting the <strong>key drivers of risk</strong> for each customer, the tool supports interpretable, 
+    actionable decisions, allowing insurers to optimize pricing, reduce exposure to high-risk policies, 
+    and enhance customer satisfaction. Built as an interactive Streamlit application, it can be extended 
+    for cloud deployment, multi-user access, automated data ingestion, and ongoing performance monitoring.
+</p>
+
+<p>
+    <strong>Audience:</strong> Insurance analysts, underwriters, actuaries, and financial planning teams.
+</p>
+
              <p class="image-title"><strong><u>Insurance Cost Prediction App – User Interface</u></strong></p>
                <img src="images/app.png"
      alt="app.png"
